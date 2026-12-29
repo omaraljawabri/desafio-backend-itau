@@ -18,6 +18,13 @@ API construída para resolução do desafio backend de nível junior do itáu pr
 
 A Api foi documentada utilizando Swagger e springdoc-openapi. Caso queira ter acesso a documentação, acesse o link: `http://localhost:8080/swagger-ui/index.html` com a aplicação funcionando.
 
+## 🧪 Testes e análise estática
+
+    Testes: ./mvnw test
+    SpotBugs: ./mvnw compile spotbugs:check
+
+Os dois também rodam no GitHub Actions em toda pull request.
+
 ## ✔️ Requisitos extras cumpridos pela aplicação
 1. **Testes automatizados:** Sejam unitários e/ou funcionais, testes automatizados são importantes e ajudam a evitar problemas no futuro. Se você fizer testes automatizados, atente-se na efetividade dos seus testes! Por exemplo, testar apenas os "caminhos felizes" não é muito efetivo. ✔️
 2. **Containerização:** Você consegue criar meios para disponibilizar sua aplicação como um container? _OBS: Não é necessário publicar o container da sua aplicação!_ ✔️
@@ -37,6 +44,8 @@ A Api foi documentada utilizando Swagger e springdoc-openapi. Caso queira ter ac
 - Swagger
 - Jib para imagem da aplicação
 - SonarQube
+- SpotBugs
+- GitHub Actions
 - JaCoCo
 - JUnit
 - Mockito
